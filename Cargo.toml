@@ -1,0 +1,20 @@
+[package]
+name = "starvigil"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Starvigil: a first-person space fight in the terminal. Hold the line for your starbases across a galaxy of sectors. Rust + Ratatui"
+
+[dependencies]
+ratatui = "0.30"
+log = "0.4"
+env_logger = "0.11"
+rodio = { version = "0.22", default-features = false, features = ["playback"] }
+gilrs = { version = "0.11", optional = true, default-features = false, features = ["xinput"] }
+
+[features]
+default = ["gamepad"]
+gamepad = ["dep:gilrs"]
+
+[profile.release]
+debug = 1

@@ -1,0 +1,42 @@
+schema_version = 1
+id = "starvigil"
+kind = "game"
+title = "Starvigil"
+description = "A first-person space fight: the Shoal's fleets are closing on your starbases, so jump across the galactic chart and meet them from the cockpit, with shields, a tracking computer and damage to repair."
+year = 2026
+new = true
+license = "MIT"
+repo = "theasciiverse/starvigil"
+provenance = "Asciiverse made Starvigil in Rust in 2026, a cockpit space fight in the tradition of the starfield games of 1979, with its own enemy, ships and galaxy."
+topics = ["space", "shooter", "3d", "cockpit", "strategy", "braille", "gamepad"]
+genre = "shooter"
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# settings, best scores and the session log go to $XDG_STATE_HOME/starvigil
+[exec]
+game = "starvigil"
+args = []
+
+[min_terminal]
+cols = 80
+rows = 24
+
+[requires]
+utf8 = true
+color = "truecolor"
+mouse = false
+gamepad = true
+glyphs = ["braille"]
+system_deps = ["libasound2", "libudev1"]
+
+# 100x30, asciiverse/record-preview.sh: the demo pilot flies a mission
+# (--demo --seed 21); the still is a Darter close up at 18 s
+[media]
+cast = "asciiverse/starvigil.cast"
+thumbnail_at = 18.0
+
+[release]
+source = "github"
